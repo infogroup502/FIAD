@@ -1,5 +1,8 @@
-# FIAD
-This repository contains the official implementation for the paper [Fourier-Informed Spatiotemporal Anomaly Detection for Industrial Multisensor Signals]().
+# Fourier-Informed Spatiotemporal Anomaly Detection for Industrial Multisensor Signals
+This repository provides a PyTorch implementation of FIAD ([paper](https://ieeexplore.ieee.org/abstract/document/11774904)).
+
+## Main Result
+<img src="https://github.com/infogroup502/TFSAD/blob/main/img/result.png" width="850px">
 
 ## Requirements
 The recommended requirements for FIAD are specified as follows:
