@@ -1,0 +1,91 @@
+#################################Genesis#################################
+2026-06-30 13:42:54
+================ Hyperparameters ===============
+anormly_ratio: 0.3
+batch_size: 16
+d_model: 128
+data_path: Genesis
+dataset: Genesis
+device_ids: [0, 1, 2, 3]
+devices: 0,1,2,3
+freq_loss_weight: 0.5
+freq_score_weight: 0.5
+gpu: 0
+index: 137
+input_c: 18
+loss_fuc: MSE
+lr: 0.0001
+mlp_layers: 2
+mode: train
+model_save_path: checkpoints
+num_epochs: 1
+output_c: 18
+r: 0.5
+spatial_cnn_channels: 1
+spatial_num_sin_waves: 20
+spatial_size: [8]
+stage1_epochs: 3
+stage1_lr: 0.001
+stage2_epochs: 3
+stage2_lr: 0.0001
+step: 3
+time_cnn_channels: 1
+time_num_sin_waves: 20
+time_size: [10]
+topk_k: 3
+use_gpu: True
+use_multi_gpu: True
+use_similarity: True
+win_size: 10
+====================  Train  ===================
+step: 3
+step: 3
+step: 3
+step: 3
+
+Begin two-phase training
+============================================================
+time_size           : 10
+spatial_size        : 8
+freq_loss_weight    : 0.5
+freq_score_weight   : 0.5
+use_similarity      : True
+stage2 mode         : concat ST features -> time window / spatial window
+============================================================
+Stage1 Epoch [1/3] Loss: 1.496518, Time: 5.53s
+Stage1 Epoch [2/3] Loss: 0.441031, Time: 2.99s
+Stage1 Epoch [3/3] Loss: 0.314707, Time: 3.08s
+Stage2 Epoch [1/3] Loss: 839.428012, Time: 12.75s
+Stage2 Epoch [2/3] Loss: 207.156258, Time: 10.95s
+Stage2 Epoch [3/3] Loss: 149.285941, Time: 11.14s
+
+Start testing
+============================================================
+anormly_ratio: 0.3
+thresh: 0.999866
+test_energy.shape: (6480,)
+test_labels.shape: (6480,)
+pred.shape: (6480,), gt.shape: (6480,)
+f1_score_ori          : 0.0588
+f05_score_ori         : 0.0459
+f1_score_pa           : 0.0000
+pa_accuracy           : 0.9972
+pa_precision          : 0.7500
+pa_recall             : 0.9600
+pa_f_score            : 0.8421
+range_f_score         : 0.1905
+f1_score_c            : 0.1992
+MCC_score             : 0.8473
+Affiliation precision : 0.8219
+Affiliation recall    : 0.9683
+Affiliation F1        : 0.8891
+R_AUC_ROC             : 0.6755
+R_AUC_PR              : 0.5587
+VUS_ROC               : 0.7089
+VUS_PR                : 0.5946
+============================================================
+Final evaluation results
+Accuracy  : 0.9972
+Precision : 0.7500
+Recall    : 0.9600
+F1-score  : 0.8421

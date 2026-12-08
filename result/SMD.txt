@@ -1,0 +1,104 @@
+#################################SMD#################################
+================ Hyperparameters ===============
+anormly_ratio: 0.92
+batch_size: 128
+d_model: 128
+data_path: SMD
+dataset: SMD
+device_ids: [0, 1, 2, 3]
+devices: 0,1,2,3
+freq_loss_weight: 1.0
+freq_score_weight: 0.1
+gpu: 0
+index: 137
+input_c: 38
+loss_fuc: MSE
+lr: 0.0001
+mlp_layers: 2
+mode: train
+model_save_path: checkpoints
+num_epochs: 1
+output_c: 38
+r: 0.5
+spatial_cnn_channels: 1
+spatial_num_sin_waves: 20
+spatial_size: [15]
+stage1_epochs: 10
+stage1_lr: 0.001
+stage2_epochs: 10
+stage2_lr: 0.0001
+step: 25
+time_cnn_channels: 1
+time_num_sin_waves: 50
+time_size: [10]
+topk_k: 3
+use_gpu: True
+use_multi_gpu: True
+use_similarity: True
+win_size: 60
+====================  Train  ===================
+step: 25
+step: 25
+step: 25
+step: 25
+
+Begin two-phase training
+============================================================
+time_size           : 10
+spatial_size        : 15
+freq_loss_weight    : 1.0
+freq_score_weight   : 0.1
+use_similarity      : True
+stage2 mode         : concat ST features -> time window / spatial window
+============================================================
+Stage1 Epoch [1/10] Loss: 2.919677, Time: 5.64s
+Stage1 Epoch [2/10] Loss: 0.873107, Time: 4.25s
+Stage1 Epoch [3/10] Loss: 0.819509, Time: 4.19s
+Stage1 Epoch [4/10] Loss: 0.813306, Time: 4.25s
+Stage1 Epoch [5/10] Loss: 0.811320, Time: 4.37s
+Stage1 Epoch [6/10] Loss: 0.810587, Time: 4.23s
+Stage1 Epoch [7/10] Loss: 0.810195, Time: 4.18s
+Stage1 Epoch [8/10] Loss: 0.809978, Time: 4.21s
+Stage1 Epoch [9/10] Loss: 0.809849, Time: 4.33s
+Stage1 Epoch [10/10] Loss: 0.809751, Time: 4.34s
+Stage2 Epoch [1/10] Loss: 2853.838680, Time: 25.16s
+Stage2 Epoch [2/10] Loss: 929.646411, Time: 24.13s
+Stage2 Epoch [3/10] Loss: 620.123761, Time: 24.11s
+Stage2 Epoch [4/10] Loss: 505.101398, Time: 24.16s
+Stage2 Epoch [5/10] Loss: 452.483802, Time: 24.21s
+Stage2 Epoch [6/10] Loss: 425.904687, Time: 24.18s
+Stage2 Epoch [7/10] Loss: 412.055026, Time: 24.18s
+Stage2 Epoch [8/10] Loss: 404.650342, Time: 24.20s
+Stage2 Epoch [9/10] Loss: 400.698190, Time: 24.22s
+Stage2 Epoch [10/10] Loss: 398.576998, Time: 24.23s
+
+Start testing
+============================================================
+anormly_ratio: 0.92
+thresh: 0.999971
+test_energy.shape: (708420,)
+test_labels.shape: (708420,)
+pred.shape: (708420,), gt.shape: (708420,)
+f1_score_ori          : 0.0267
+f05_score_ori         : 0.0193
+f1_score_pa           : 0.0003
+pa_accuracy           : 0.9898
+pa_precision          : 0.8227
+pa_recall             : 0.9633
+pa_f_score            : 0.8875
+range_f_score         : 0.0767
+f1_score_c            : 0.1347
+MCC_score             : 10.4621
+Affiliation precision : 0.5304
+Affiliation recall    : 0.9560
+Affiliation F1        : 0.6823
+R_AUC_ROC             : 0.7973
+R_AUC_PR              : 0.7273
+VUS_ROC               : 0.8040
+VUS_PR                : 0.7343
+============================================================
+Final evaluation results
+Accuracy  : 0.9898
+Precision : 0.8227
+Recall    : 0.9633
+F1-score  : 0.8875

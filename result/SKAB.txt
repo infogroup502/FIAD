@@ -1,0 +1,96 @@
+#################################SKAB#################################
+================ Hyperparameters ===============
+anormly_ratio: 0.3
+batch_size: 16
+d_model: 128
+data_path: SKAB
+dataset: SKAB
+device_ids: [0, 1, 2, 3]
+devices: 0,1,2,3
+freq_loss_weight: 0.5
+freq_score_weight: 0.5
+gpu: 0
+index: 137
+input_c: 8
+loss_fuc: MSE
+lr: 0.0001
+mlp_layers: 2
+mode: train
+model_save_path: checkpoints
+num_epochs: 1
+output_c: 8
+r: 0.1
+spatial_cnn_channels: 1
+spatial_num_sin_waves: 10
+spatial_size: [8]
+stage1_epochs: 6
+stage1_lr: 0.001
+stage2_epochs: 6
+stage2_lr: 0.0001
+step: 3
+time_cnn_channels: 1
+time_num_sin_waves: 10
+time_size: [10]
+topk_k: 3
+use_gpu: True
+use_multi_gpu: True
+use_similarity: False
+win_size: 10
+====================  Train  ===================
+step: 3
+step: 3
+step: 3
+step: 3
+
+Begin two-phase training
+============================================================
+time_size           : 10
+spatial_size        : 8
+freq_loss_weight    : 0.5
+freq_score_weight   : 0.5
+use_similarity      : False
+stage2 mode         : concat ST features -> time window / spatial window
+============================================================
+Stage1 Epoch [1/6] Loss: 2.050753, Time: 3.66s
+Stage1 Epoch [2/6] Loss: 1.081254, Time: 1.85s
+Stage1 Epoch [3/6] Loss: 1.000055, Time: 1.88s
+Stage1 Epoch [4/6] Loss: 0.994972, Time: 1.89s
+Stage1 Epoch [5/6] Loss: 0.994358, Time: 1.92s
+Stage1 Epoch [6/6] Loss: 0.994110, Time: 2.25s
+Stage2 Epoch [1/6] Loss: 127.351220, Time: 6.11s
+Stage2 Epoch [2/6] Loss: 42.984671, Time: 5.31s
+Stage2 Epoch [3/6] Loss: 27.769898, Time: 4.93s
+Stage2 Epoch [4/6] Loss: 22.846207, Time: 4.46s
+Stage2 Epoch [5/6] Loss: 20.558106, Time: 4.68s
+Stage2 Epoch [6/6] Loss: 19.510915, Time: 5.08s
+
+Start testing
+============================================================
+anormly_ratio: 0.3
+thresh: 0.999995
+test_energy.shape: (5710,)
+test_labels.shape: (5710,)
+pred.shape: (5710,), gt.shape: (5710,)
+f1_score_ori          : 0.0060
+f05_score_ori         : 0.0037
+f1_score_pa           : 0.0000
+pa_accuracy           : 0.9998
+pa_precision          : 0.9995
+pa_recall             : 1.0000
+pa_f_score            : 0.9998
+range_f_score         : 0.9091
+f1_score_c            : 0.9231
+MCC_score             : 0.9996
+Affiliation precision : 0.9674
+Affiliation recall    : 0.7908
+Affiliation F1        : 0.8702
+R_AUC_ROC             : 0.9547
+R_AUC_PR              : 0.9721
+VUS_ROC               : 0.9573
+VUS_PR                : 0.9742
+============================================================
+Final evaluation results
+Accuracy  : 0.9998
+Precision : 0.9995
+Recall    : 1.0000
+F1-score  : 0.9998
