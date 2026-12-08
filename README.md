@@ -1,9 +1,11 @@
 # Fourier-Informed Spatiotemporal Anomaly Detection for Industrial Multisensor Signals
 This repository provides a PyTorch implementation of FIAD ([paper](https://ieeexplore.ieee.org/abstract/document/11774904)).
 
-## Main Result
-<img src="https://github.com/infogroup502/TFSAD/blob/main/img/result.png" width="850px">
+## Model
+<img src="https://github.com/infogroup502/FIAD/blob/main/img/model.png" width="850px">
 
+## Main Result
+<img src="https://github.com/infogroup502/FIAD/blob/main/img/result.png" width="850px">
 ## Requirements
 The recommended requirements for FIAD are specified as follows:
 - arch==7.0.0
@@ -49,4 +51,17 @@ There are six files/folders in the source:
 3. To train and evaluate FIAD on a dataset, run the following command:
 ```bash
 python main.py
+```
+## BibTex Citation
+```bash
+@ARTICLE{11774904,
+  author={Chen, Lei and Fu, Wenpei and Zou, Ying and Lu, Ming and Wang, Yalin and Hu, Bowen},
+  journal={IEEE Transactions on Industrial Informatics}, 
+  title={Fourier-Informed Spatiotemporal Anomaly Detection for Industrial Multisensor Signals}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-12},
+  keywords={Modeling;Learning (artificial intelligence);Anomaly detection;Timing;Signal detection;Design methodology;Image sensors;Kernel;Correlation;Data augmentation;Anomaly detection;Fourier-informed learning;industrial multisensor system;physics-informed neural network (PINN);spatiotemporal fusion},
+  doi={10.1109/TII.2026.3745911}}
 ```
