@@ -6,6 +6,7 @@ This repository provides a PyTorch implementation of FIAD ([paper](https://ieeex
 
 ## Main Result
 <img src="https://github.com/infogroup502/FIAD/blob/main/img/result.png" width="850px">
+
 ## Requirements
 The recommended requirements for FIAD are specified as follows:
 - arch==7.0.0
